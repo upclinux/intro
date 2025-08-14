@@ -1,17 +1,22 @@
 ---
 layout: post
 title:  "游戏"
-date:   2006-12-31 00:00:00
+date:   2025-08-14 00:00:00
 ---
 * content
 {:toc}
 
 因为 Linux 的用户和 Windows 比（或者跟 Mac 比），太少了，所以没有人愿意给 Linux 系统开发游戏。毕竟一个游戏的成本高到罄竹难书。
 
+
 # Steam
 
 V 社（Valve）还是比较给力的，Steam 平台上面的 Linux 游戏越来越多。如果你买了正版游戏，而且游戏支持 Linux，那太棒了！
-
+2018 年 8 月 22 日，Steam [宣布](https://steamcommunity.com/games/221410/announcements/detail/1696055855739350561) 给 Steam Play 增加一个新组件:Proton，用于支持在 Linux 平台上玩 Windows 的游戏。
+这个组件是 Wine 的一个分支。经过多年的发展，体验已经相当不错了。
+关于非 Linux 平台原生的游戏，通过 Steam Play 运行的兼容性列表可在 [ProtonDB](http://www.protondb.com) 查询。
+也就是说，只要启用这个组件，就可以在 Linux 上玩很多 Windows 的游戏了。
+同时，你可以将非steam游戏导入steam，借助proton运行，同样能获得较好的体验。
 [% callout %]
 
 #### 写给买不起正版的玩家
@@ -19,6 +24,10 @@ V 社（Valve）还是比较给力的，Steam 平台上面的 Linux 游戏越来
 Steam 平台中很多游戏（特别是 V 社自己的游戏）经常打折扣，折扣最低可以打到只有一折。所以，只要你肯等，一般游戏都能以一个能够接受的价格买下来。此外 Steam 支持支付宝，所以付钱不是一件太麻烦的事儿。
 
 [% endcallout %]
+
+# Lutris
+Lutris 是 Linux 上的开源游戏平台，它可以在一个单一界面中管理的 Linux 游戏、Windows 游戏、仿真控制台游戏和浏览器游戏。它还包含社区编写的安装脚本，使得游戏的安装过程更加简单。
+Lutris 支持超过 20 个模拟器并且提供了从七十年代到现在的大多数游戏系统。
 
 # Wine
 

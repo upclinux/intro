@@ -1,11 +1,28 @@
 ---
 layout: post
 title:  "输入法"
+date:   2025-8-14 00:00:00
 ---
 * content
 {:toc}
 
 在 Linux 系统中，中文输入曾经是一个极大的问题，虽然自带拼音输入法，但是不如现代输入法好用，而且 Ubuntu 14.04 自带输入法有一个无法调全拼只能双拼的 bug（在后续版本得到了修复）。
+目前在Linux中主流的输入框架有两种
+-iBus
+-Fcitx
+
+# iBus
+一般Ubuntu 默认安装的是 iBus
+如果没有，你可以使用以下指令安装：
+```
+    sudo apt-get update
+    sudo apt-get install ibus ibus-clutter ibus-gtk ibus-qt4
+```
+其默认配置支持拼音、双拼、五笔等主流输入法。
+# Fcitx
+目前Fcitx割裂为Fcitx4和[Fcitx5](https://fcitx-im.org/wiki/Fcitx_5/zh-cn)。
+如果你想使用[搜狗输入法](https://shurufa.sogou.com/linux/guide)，你必须选择Fcitx4。
+[Fcitx5](https://fcitx-im.org/wiki/Fcitx_5/zh-cn)是目前表现最好的输入框架，同样原生支持拼音、五笔等输入法。
 
 # 中州韵 (Rime)
 
